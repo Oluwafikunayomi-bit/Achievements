@@ -32,5 +32,7 @@ Introductory courses covering the fundamentals of data science, machine learning
 Core statistics knowledge for data analysis.
 - [Introduction to Statistics](https://www.datacamp.com/completed/statement-of-accomplishment/course/646a6161e7b8c44e97cd501aa6dc552acc2453d8)
 
+### Data Analytics Training
+-[TechCrush](https://techcrush.s3.eu-west-1.amazonaws.com/certificates/Data-Analysis/4f5b3b90-cc6a-4bf4-9b23-f04e71c99b13-1797494111593.pdfOP)
 ##  Connect with Me
 - [LinkedIn](www.linkedin.com/in/oluwafikunayomi-eniatimo-672967273)
